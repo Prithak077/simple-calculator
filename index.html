@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Calculator</title>
+  <meta name="description" content="A simple calculator that adds, subtracts, multiplies and divides. Works with the mouse and the keyboard." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <div class="screen" aria-live="polite">
+      <p class="expression" id="expression"></p>
+      <p class="display" id="display">0</p>
+    </div>
+
+    <div class="keys">
+      <button class="key fn" data-key="AC" aria-label="clear">AC</button>
+      <button class="key fn" data-key="±" aria-label="plus or minus">±</button>
+      <button class="key fn" data-key="%">%</button>
+      <button class="key op" data-key="÷" aria-label="divide by">÷</button>
+
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key op" data-key="×" aria-label="times">×</button>
+
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key op" data-key="−" aria-label="minus">−</button>
+
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key op" data-key="+">+</button>
+
+      <button class="key" data-key="0">0</button>
+      <button class="key" data-key=".">.</button>
+      <button class="key fn" data-key="⌫" aria-label="delete">⌫</button>
+      <button class="key eq" data-key="=">=</button>
+    </div>
+  </main>
+
+  <p class="hint">Keyboard: numbers, + − * /, Enter for =, Backspace to delete, Esc to clear.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

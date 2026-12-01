@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 24px 16px;
+  background: #f4f2ee;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 340px;
+  padding: 20px;
+  border-radius: 28px;
+  background: #0c0c12;
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.45);
+}
+
+.screen {
+  height: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 0 8px 12px;
+  overflow: hidden;
+}
+
+.expression {
+  min-height: 20px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 14px;
+  color: #8a8aa0;
+}
+
+.display {
+  max-width: 100%;
+  margin-top: 4px;
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.display.medium { font-size: 38px; }
+.display.small { font-size: 30px; }
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.key {
+  height: 64px;
+  border: 0;
+  border-radius: 18px;
+  font: inherit;
+  font-size: 22px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  transition: background 0.15s, transform 0.08s;
+}
+.key:hover { background: rgba(255, 255, 255, 0.11); }
+.key:active { transform: scale(0.94); }
+.key:focus-visible { outline: 2px solid #5b8cff; outline-offset: 2px; }
+
+.key.fn { background: rgba(255, 255, 255, 0.13); }
+.key.fn:hover { background: rgba(255, 255, 255, 0.19); }
+
+.key.op { background: rgba(47, 107, 245, 0.22); color: #8db4ff; }
+.key.op:hover { background: rgba(47, 107, 245, 0.32); }
+.key.op.active { background: #fff; color: #0c0c12; }
+
+.key.eq { background: #2f6bf5; }
+.key.eq:hover { background: #3f78ff; }
+
+.hint {
+  max-width: 340px;
+  text-align: center;
+  font-size: 13px;
+  color: #6b6b7b;
+}
